@@ -100,6 +100,7 @@ section { scroll-margin-top: 60px; }
 .loud { font-size: 32px; line-height: 1.375; max-width: none; }
 .get h2, .set h2, .rules h2, .hands h2, .shots h2, .keeps h2 { margin-bottom: 14px; }
 .ways { margin: 0 0 18px; }
+.get p + p { margin-top: 14px; }
 .ways > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 14px; padding: 9px 0; }
 .ways dt { font-size: 19px; }
 .ways dd::before { content: ""; flex: 1 1 24px; height: var(--u); align-self: center; background: repeating-linear-gradient(90deg, var(--bark) 0 var(--u), transparent 0 calc(var(--u) * 4)); }
